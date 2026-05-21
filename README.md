@@ -39,6 +39,12 @@ Then call the function with the appropriate parameters.
 ## Analyse of API
 The selectLibaresVersion go over the api calles that are made and search to typically libaries that used and search for version numbers, first only in the url and if there is no hit it load the JavaScript code and search there for version numbers
 
+## Random Selection
+This is file that you take a input file and select the 100 domains out of the list
+
+## Rankdomains 
+Take the tranko list to map the domain from a list to map that on the 100K to give it a rank in a domain.
+
 ## Notes
 
 * Make sure your MongoDB instance is running and accessible via `MONGO_URI`.
